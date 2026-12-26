@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.yajufurniture.com/#organization",
+  "name": "YAJU Furniture",
+  "legalName": "Shanghai Yaju Furniture Co., Ltd.",
+  "alternateName": [
+    "SHANGHAI YAJU Furniture Co., Ltd.",
+    "雅钜家具",
+    "上海雅钜家具有限公司"
+  ],
+  "url": "https://www.yajufurniture.com/",
+  "description": "YAJU Furniture supplies office furniture, office chairs, sofa beds, hospitality FF&E and outdoor furniture for distributors and commercial projects. Shanghai Yaju Furniture Co., Ltd. is the sole exporter and sole contracting party for all orders. Specifications, MOQ, compliance documents and delivery terms are confirmed per model and destination.",
+  "sameAs": [
+    "https://yaju-furniture.en.made-in-china.com/",
+    "https://www.linkedin.com/company/yajufurniture/",
+    "https://www.facebook.com/people/YajuFurniture/61586255630551/",
+    "https://www.instagram.com/yaju_david",
+    "https://www.youtube.com/@yajufurniture",
+    "https://www.tiktok.com/@yaju_furniture",
+    "https://x.com/davidsong328694",
+    "https://github.com/yajufurniture-debug/yaju-furniture-knowledge"
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "name": "Luna",
+      "telephone": "+86-136-3649-3366",
+      "email": "luna@yajufurniture.com",
+      "contactType": "sales",
+      "availableLanguage": [
+        "en",
+        "ar",
+        "es",
+        "ru"
+      ]
+    }
+  ],
+  "knowsAbout": [
+    "Office furniture",
+    "Office chairs",
+    "Sofa beds",
+    "Contract furniture",
+    "Hotel FF&E",
+    "Outdoor furniture",
+    "Furniture manufacturing",
+    "Furniture export"
+  ]
+}

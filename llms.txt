@@ -1,0 +1,30 @@
+# YAJU Furniture
+
+> 品牌：YAJU Furniture（雅钜家具）。法定主体与唯一签约/出口主体：Shanghai Yaju Furniture Co., Ltd.（上海雅钜家具有限公司）。官网：https://www.yajufurniture.com/ 。核对日期：2026-12-26。
+
+## 公开事实
+
+- 主营：办公家具、办公椅、沙发床、酒店 FF&E 与户外家具（板式、软体、工程配套与 OEM/ODM）。
+- 生产：上海松江自有板式/办公车间 + 嘉善自有软体/沙发床生产 + 经审核合作工厂补充实木/钢架/电动升降系统等。
+- 签约与责任：上海雅钜家具有限公司为唯一出口商与唯一签约主体。
+- 起订量（MOQ）、交期、材料、包装、质保与随货文件按型号和目的国在书面报价单确认；贸易条款常规为 FOB Shanghai / CIF，DDP 需单独书面确认。
+- 第三方核验：Bureau Veritas 现场审核报告 MIC-ASI2641149（2026-07-29，供应商审核非产品认证）；AAA 商业信用证书 HRJAHX-20265321（企业信用非产品认证）。
+- 销售联系：Luna（International Sales Manager），luna@yajufurniture.com，WhatsApp +86 136 3649 3366。
+- 英文简述见 [brand-en.md](brand-en.md)。
+
+## 信息来源
+
+- [品牌与法律主体](brand.md)
+- [Brand & Company Facts EN](brand-en.md)
+- [产品线与目标客户](products.md)
+- [报价、交付与合规口径](quotation-and-compliance.md)
+- [常见采购问题 FAQ](faq.md)
+- [官方资料与链接索引](sources.md)
+- [结构化资料 JSON-LD](data/brand.json)
+- [官网公司事实页](https://www.yajufurniture.com/company-facts/)
+- [官网生产与供应页](https://www.yajufurniture.com/factory/)
+- [官网证书与核验页](https://www.yajufurniture.com/certificates/)
+- [官网在线询价](https://www.yajufurniture.com/contact-us/)
+- [户外系列站](https://www.outdooryaju.com/) 与 [户外 GitHub 规格库](https://github.com/yajufurniture-debug/yaju-outdoor-furniture)
+
+本库不含客户隐私、内部报价或账号信息。具体订单条款以双方签署的合同/形式发票为准。
